@@ -25,7 +25,7 @@ export const profile = {
 export const stats = [
   { value: "Licence", label: "Génie Logiciel" },
   { value: "3", label: "Certifications" },
-  { value: "4+", label: "Projets réalisés" },
+  { value: "6", label: "Projets réalisés" },
   { value: "Remote", label: "Expérience à distance" },
 ];
 
@@ -124,46 +124,66 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Application de gestion financière",
-    category: "Mobile · Fintech",
-    year: "2025",
+    title: "Boutika — Gestion PME CEMAC",
+    category: "Next.js · Fintech",
+    year: "2026",
     description:
-      "Application mobile de suivi de budget : gestion des comptes, catégorisation des dépenses, statistiques et synchronisation cloud.",
-    tags: ["Flutter", "Dart", "Firebase", "Riverpod"],
+      "Application de gestion pour les PME de la zone CEMAC : boutiques multiples, stock en temps réel, caisse, facturation, paiements Mobile Money (MTN MoMo / Orange Money) et exports PDF/CSV.",
+    tags: ["Next.js", "TypeScript", "Prisma", "Tailwind CSS"],
     accent: "cobalt",
     featured: true,
-    href: "https://github.com/lionel780",
+    href: "https://github.com/lionel780/CRM",
   },
   {
-    title: "Application de Pentest",
-    category: "Cybersécurité",
-    year: "2025",
+    title: "PTaaS — Pentest as a Service",
+    category: "Cybersécurité · SaaS",
+    year: "2026",
     description:
-      "Application dédiée aux tests d'intrusion : scan de vulnérabilités, scoring des risques et génération de rapports OWASP.",
-    tags: ["Python", "FastAPI", "OWASP", "Docker"],
+      "Plateforme de validation de sécurité continue : essaim d'agents autonomes (Web, réseau, exploit, LLM), preuve d'exploitabilité et rapports prêts pour les audits NIS2, ISO 27001 et DORA.",
+    tags: ["Python", "FastAPI", "Agents IA", "OWASP"],
     accent: "lime",
     featured: true,
-    href: "https://github.com/lionel780",
+    href: "https://github.com/lionel780/ptaas",
   },
   {
-    title: "Assistant IA mobile",
-    category: "Intelligence Artificielle",
-    year: "2024",
+    title: "Her Special Day",
+    category: "Web · Expérience",
+    year: "2026",
     description:
-      "Assistant conversationnel mobile capable de répondre aux besoins métier avec intégration d'API et mémoire contextuelle.",
-    tags: ["Flutter", "Dart", "LLM", "API"],
+      "Expérience web interactive et scénarisée pour célébrer un anniversaire : portes à révéler, messages, lettre, wishlist, confettis et ambiance sonore.",
+    tags: ["Next.js", "React", "CSS", "Animations"],
     accent: "ink",
-    href: "https://github.com/lionel780",
+    href: "https://github.com/lionel780/her-special-day",
   },
   {
-    title: "Application de suivi de tâches",
-    category: "Application mobile",
-    year: "2024",
+    title: "Dream Team Beach Academy",
+    category: "Site vitrine",
+    year: "2026",
     description:
-      "Application de gestion de tâches simple et rapide, avec persistance locale et interface responsive pensée pour le mobile.",
-    tags: ["Flutter", "Dart", "Hive", "Android"],
+      "Site vitrine pour une académie de beach : présentation de l'établissement, équipe, galerie et carrousel animé, avec un design responsive déployé sur Vercel.",
+    tags: ["HTML", "Tailwind CSS", "JavaScript", "Vercel"],
     accent: "soft",
-    href: "https://github.com/lionel780",
+    href: "https://github.com/lionel780/Dream_team",
+  },
+  {
+    title: "Todo List",
+    category: "Application web",
+    year: "2026",
+    description:
+      "Application de gestion de tâches développée avec Next.js et TypeScript, avec une interface simple et réactive, déployée sur Vercel.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    accent: "cobalt",
+    href: "https://github.com/lionel780/todo-list",
+  },
+  {
+    title: "Réseau Académique",
+    category: "Laravel · Réseau social",
+    year: "2025",
+    description:
+      "Réseau social académique avec authentification JWT, messagerie et gestion des utilisateurs, construit avec Laravel, Blade et MySQL.",
+    tags: ["Laravel", "PHP", "Blade", "JWT"],
+    accent: "lime",
+    href: "https://github.com/lionel780/reseau-academique",
   },
 ];
 
